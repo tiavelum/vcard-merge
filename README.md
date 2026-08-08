@@ -1,5 +1,7 @@
 # vcard-merge
 
+![tests](https://github.com/tiavelum/vcard-merge/actions/workflows/test.yml/badge.svg)
+
 Merge and deduplicate vCard address books without losing data.
 
 Built while consolidating a real address book that had drifted across iCloud
