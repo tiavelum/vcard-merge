@@ -1,0 +1,24 @@
+# NEVER commit real address books.
+# Contacts are other people's personal data and public repos get scraped.
+*.vcf
+*.vcard
+*.csv
+!tests/fixtures/*.vcf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

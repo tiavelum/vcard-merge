@@ -1,0 +1,39 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Muster;Anna;;;
+FN:Anna Muster
+TEL;type=CELL:079 123 45 67
+EMAIL;type=INTERNET:anna@example.com
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Muster;Anna;;;
+FN:Anna Muster
+item1.TEL:+41791234567
+BDAY:1980-01-15
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Beispiel;Bruno;;;
+FN:Bruno Beispiel
+TEL;type=HOME:0041 44 555 66 77
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Beispiel;Clara;;;
+FN:Clara Beispiel
+TEL;type=HOME:0041 44 555 66 77
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Beispiel;Dora;;;
+FN:Dora Beispiel
+TEL;type=HOME:044 555 66 77
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:de Wilde;Bart;;;
+FN:Bart de Wilde
+TEL;type=CELL:+32 470 11 22 33
+NOTE:This is a very long note that exists purely to exercise the line folding logic in the parser and emitter round trip
+END:VCARD
